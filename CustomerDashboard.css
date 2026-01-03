@@ -1,0 +1,24 @@
+.customer-dashboard {
+  padding: 20px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.restaurant-list {
+  padding: 0;
+}
+
+.restaurant-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.restaurant-img {
+  width: 100px;
+}

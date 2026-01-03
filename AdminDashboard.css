@@ -1,0 +1,44 @@
+.admin-dashboard {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+  background-color: #f8f9fa;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.restaurant-list {
+  padding: 0;
+}
+
+.restaurant-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.restaurant-img {
+  width: 100px;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
